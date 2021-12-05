@@ -16,11 +16,11 @@ This data is not synchronized and not automatically copied anywhere else. Curren
 <li>Extension settings
 </li></ul>
 
-- Described collected data is necessary for proper associate stats (likes \ dislikes) with currently watched video.
+Described collected data is necessary for proper associate stats (likes \ dislikes) with currently watched video.
 
-- The user can completely remove all the settings provided to the extension through the removal of the extension.
+The user can completely remove all the settings provided to the extension through the removal of the extension.
 
-- The extension does not share collected data with other extensions or any thirdparty services. 
+The extension does not share collected data with other extensions or any thirdparty services. 
 
 Extension sends "Video Id" variable-identificator to get extended information about video (display dislikes \ likes count). Variable sends only on API sevices listed in extension [Settings] -> [Data sources order] list  with "Reciev data" option checked. You can restrict this by uncheck option for specifed api. This can affect on work of extension, so be careful and reset by defaults if needed.
 
