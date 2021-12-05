@@ -1,4 +1,4 @@
-This page informs of our policies regarding the collection, use, and disclosure of personal data when use "KellyC Return Youtube Dislike" extension.
+This page informs about how my extension "KellyC Return Youtube Dislike" collect or use data during work.
 
 <b> 1. How and why the extension collects and uses data</b>
 <b> 1.1 Method of saving data and general information</b>       
@@ -6,7 +6,7 @@ This page informs of our policies regarding the collection, use, and disclosure 
 - For store data, the extension uses  <i>Web Storage API</i> ("Browser API").
 
 "Browser API" are mechanisms to store small amount of data on your device. 
-This data is not synchronized and not automatically copied anywhere else. Currently extension store only parameters configured on extension options page.
+This data is not synchronized and not automatically copied anywhere else. Currently extension store only parameters configured on extension options page, NO any personal data (browsing history \ video ids etc.) is stored.
 
 <b> This extension collects the data below (hereinafter referred to as "user personal data"): </b>
 
