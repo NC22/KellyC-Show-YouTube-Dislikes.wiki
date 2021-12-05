@@ -12,3 +12,13 @@ Currently supported data providers :
 - API by CatFace (my server, currently used as cache for metadata)
 
 Some of "dislike" providers services archivate current data from youtube and then will combine it with itself based on actions that user do via them extension. So of cource its possible that some service can replace data and "cheat", so it will possible to just "turn off" one service manualy in this case. Problem that currently not many independed data services exist and still in development from server side to.
+
+For developers and some people who want to know how extension make requests see source code of api providers here : (dummy.js for methods description)
+
+https://github.com/NC22/KellyC-Return-YouTube-Dislikes/tree/main/lib/api
+
+all callbacks related to https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/lib/kellyShowRate.js
+
+request starts from background service worker, all cookies data excluded by "credentials : omit" mode
+
+https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/lib/kellyDispetcher.js#L140
