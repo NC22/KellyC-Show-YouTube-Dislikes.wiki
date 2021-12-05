@@ -4,5 +4,11 @@ I already implemented configuration manager (version > 1.1.1.6) to let user desi
 
 <img src="https://catface.ru/userfiles/media/udata_1638553359_aryfgiax.png">
 
+Currently supported data providers :
 
-Currently some of "dislike" providers services archivate current data from youtube and then will combine it with itself based on actions that user do via them extension. So of cource its possible that some service can replace data and "cheat", so it will possible to just "turn off" one service manualy in this case. Problem that currently not many independed data services exist and still in development from server side to (Sponsors Block api still in dev - no data, returnyoutubedislikes.com - currently only archivates data, but very accurrate)
+- YouTube metadata parsing (used by default)
+- API by Return YouTube Dislikes (https://returnyoutubedislike.com/)
+- API by SponsorBlock (Documentation) - Currently available only for developers on github releases. Uses its own data base so there is almost zero data for current time.
+- API by CatFace (my server, currently used as cache for metadata)
+
+Some of "dislike" providers services archivate current data from youtube and then will combine it with itself based on actions that user do via them extension. So of cource its possible that some service can replace data and "cheat", so it will possible to just "turn off" one service manualy in this case. Problem that currently not many independed data services exist and still in development from server side to.
