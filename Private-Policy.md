@@ -20,7 +20,7 @@ Described collected data is necessary for proper associate stats (likes \ dislik
 
 The user can completely remove all the settings provided to the extension through the removal of the extension.
 
-The extension does not share collected data with other extensions or any thirdparty services. 
+The extension does not share collected data with other extensions or any thirdparty services. It sends "videoId" variable only on API sevices listed in extension [Settings] -> [Data sources order] to get associated stat
 
 Extension sends "Video Id" variable-identificator to get extended information about video (display dislikes \ likes count). Variable sends only on API sevices listed in extension [Settings] -> [Data sources order] list  with "Reciev data" option checked. You can restrict this by uncheck option for specifed api. This can affect on work of extension, so be careful and reset to defaults if needed.
 
