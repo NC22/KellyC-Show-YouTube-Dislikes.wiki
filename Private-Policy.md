@@ -22,7 +22,7 @@ The user can completely remove all the settings provided to the extension throug
 
 The extension does not share collected data with other extensions or any thirdparty services. 
 
-Extension sends "Video Id" variable-identificator to get extended information about video (display dislikes \ likes count). Variable sends only on API sevices listed in extension [Settings] -> [Data sources order] list  with "Reciev data" option checked. You can restrict this by uncheck option for specifed api. This can affect on work of extension, so be careful and reset by defaults if needed.
+Extension sends "Video Id" variable-identificator to get extended information about video (display dislikes \ likes count). Variable sends only on API sevices listed in extension [Settings] -> [Data sources order] list  with "Reciev data" option checked. You can restrict this by uncheck option for specifed api. This can affect on work of extension, so be careful and reset to defaults if needed.
 
 Extension sends "Browse Id" (an 256 hash unpersonalized identificator) \ "Video Id" variable-identificators to send request for count your like \\ dislike action to specifed API. Variable sends only on API sevices listed in extension [Settings] -> [Data sources order] list with "Send actions" option checked. You can restrict this by uncheck option for specifed api.
 
