@@ -1,6 +1,6 @@
 This page informs about how my extension "KellyC Return Youtube Dislike" collect or use data during work.
 
-<b> 1. How and why the extension collects and uses data</b>
+<b> 1. How and why the extension collects and uses data</b><br>
 <b> 1.1 Method of saving data and general information</b>       
 
 - For store data, the extension uses  <i>Web Storage API</i> ("Browser API").
