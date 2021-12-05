@@ -17,10 +17,10 @@ Some of "dislike" providers services archivate current data from youtube and the
 
 For developers and some people who want to know how extension make requests see source code of api providers here : (dummy.js for methods description)
 
-https://github.com/NC22/KellyC-Return-YouTube-Dislikes/tree/main/lib/api
+https://github.com/NC22/KellyC-Return-YouTube-Dislikes/tree/main/extension/lib/api
 
-all callbacks related to https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/lib/kellyShowRate.js
+all callbacks related to https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/extension/lib/kellyShowRate.js
 
 request starts from background service worker, all cookies data excluded by "credentials : omit" mode
 
-https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/lib/kellyDispetcher.js#L140
+https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/extension/lib/kellyDispetcher.js#L140
