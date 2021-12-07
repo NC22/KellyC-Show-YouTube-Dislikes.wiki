@@ -1,1 +1,0 @@
-https://github.com/NC22/KellyC-Return-YouTube-Dislikes/wiki/Privacy-Policy
