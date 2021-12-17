@@ -40,3 +40,9 @@ The extension does not provide access to user personal data to third-party exten
 <b>3. Ability to refuse to collect information</b>
 
 To be able to refuse to collect information, you must not perform actions that activate save or send video identificators (discrabed in paragraph <b>1.2</b>)
+
+
+# List of documents
+
+<a href="https://github.com/NC22/KellyC-Return-YouTube-Dislikes/">KellyC Return Youtube Dislike Privacy Policy</a>
+<a href="https://github.com/NC22/KellyCImageDownloader/wiki/%5BPP%5D-Privacy-Policy">KellyC Image Downloader Privacy Policy</a>
