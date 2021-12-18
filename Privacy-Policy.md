@@ -1,4 +1,4 @@
-# List of documents
+<b> List of documents</b><br>
 
 * <a href="https://github.com/NC22/KellyC-Return-YouTube-Dislikes/wiki/Privacy-Policy">KellyC Return Youtube Dislike [Privacy Policy]</a>
 * <a href="https://github.com/NC22/KellyCImageDownloader/wiki/%5BPP%5D-Privacy-Policy">KellyC Image Downloader [Privacy Policy]</a>
