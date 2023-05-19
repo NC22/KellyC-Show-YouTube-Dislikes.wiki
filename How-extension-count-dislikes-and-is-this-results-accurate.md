@@ -25,5 +25,4 @@ request starts from background service worker, all cookies data excluded by "cre
 
 https://github.com/NC22/KellyC-Return-YouTube-Dislikes/blob/main/extension/lib/kellyDispetcher.js#L140
 
-![ALL_final4](https://github.com/NC22/KellyC-Show-YouTube-Dislikes/assets/1849073/c619f33b-6e05-4e00-9f0c-457fb78af459)
 
